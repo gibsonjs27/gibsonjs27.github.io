@@ -238,6 +238,32 @@
       color: #cfcfcf;
     }
 
+
+    /* App card links */
+    .app-card-with-actions img { flex-shrink: 0; }
+    .app-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+    }
+    .app-card-actions a { color: #7de2ff; }
+    .app-card-actions .app-card-download {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: #7de2ff;
+      color: #0f1117;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .app-card-actions .app-card-download:hover { background: #acecff; }
+    .app-card-actions a:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+    @media (max-width: 480px) {
+      .app-card-with-actions { flex-direction: column; align-items: flex-start; gap: 16px; }
+      .app-card-with-actions img { width: 72px; height: 72px; }
+    }
+
     /* Contact Button */
     .contact {
       text-align: center;
@@ -329,36 +355,41 @@
   <div id="apps" class="section fade">
     <h2>Our Apps</h2>
 
-    <a href="https://apps.apple.com/us/app/the-workout-tracker-app/id6788370584" target="_blank" style="text-decoration:none; color:inherit;">
-      <div class="app-card">
-        <img src="assets/workout-icon.png" alt="Workout Tracker Icon" />
-        <div>
-          <h3>THE Workout Tracker</h3>
-          <p>A clean, intuitive fitness companion designed to help you track workouts, monitor progress, and stay motivated.</p>
+    <div class="app-card app-card-with-actions">
+      <img src="assets/workout-icon.png" alt="" />
+      <div>
+        <h3>THE Workout Tracker</h3>
+        <p>A clean, intuitive fitness companion designed to help you track workouts, monitor progress, and stay motivated.</p>
+        <div class="app-card-actions">
+          <a class="app-card-download" href="https://apps.apple.com/us/app/the-workout-tracker-app/id6788370584">Download on the App Store</a>
+          <a href="privacy.html#support">Support and privacy</a>
         </div>
       </div>
-    </a>
+    </div>
 
-    <a href="https://apps.apple.com/us/app/pool-chemistry-assistant/id6787178780" target="_blank" style="text-decoration:none; color:inherit;">
-      <div class="app-card">
-        <img src="assets/pool-icon.png" alt="Pool Chemistry Assistant Icon" />
-        <div>
-          <h3>Pool Chemistry Assistant</h3>
-          <p>Your personal pool‑care helper. Track pH, alkalinity, chlorine levels, and keep your water crystal clear.</p>
+    <div class="app-card app-card-with-actions">
+      <img src="assets/pool-icon.png" alt="" />
+      <div>
+        <h3>Pool Chemistry Assistant</h3>
+        <p>Your personal pool‑care helper. Track pH, alkalinity, chlorine levels, and keep your water crystal clear.</p>
+        <div class="app-card-actions">
+          <a class="app-card-download" href="https://apps.apple.com/us/app/pool-chemistry-assistant/id6787178780">Download on the App Store</a>
+          <a href="privacy.html#support">Support and privacy</a>
         </div>
       </div>
-    </a>
+    </div>
 
-    <a href="privacy.html#support" style="text-decoration:none; color:inherit;">
-      <div class="app-card">
-        <img src="assets/and1-stats-tracker-icon.png" alt="" />
-        <div>
-          <h3>And 1 Stats Tracker</h3>
-          <p>Track basketball scores, player stats, and playing time live. Review team records and organize game videos by season.</p>
-          <p>Support and privacy · App Store release pending</p>
+    <div class="app-card app-card-with-actions">
+      <img src="assets/and1-stats-tracker-icon.png" alt="" />
+      <div>
+        <h3>And 1 Stats Tracker</h3>
+        <p>Track basketball scores, player stats, and playing time live. Review team records and organize game videos by season.</p>
+        <div class="app-card-actions">
+          <a class="app-card-download" href="https://apps.apple.com/us/app/and-1-stats-tracker/id6843511938">Download on the App Store</a>
+          <a href="privacy.html#support">Support and privacy</a>
         </div>
       </div>
-    </a>
+    </div>
   </div>
 
 
